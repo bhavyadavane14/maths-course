@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedhāVatika × Intellia360 – MATH GENIUS LAB | 5-Day Smart Mathematics Course</title>
+  <meta name="description" content="Turn Math Into Your Child's Superpower! Join the 5-Day Live Mathematics Programme (4–8 January 2027) for children aged 8–12 years by MedhāVatika × Intellia360." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Razorpay Checkout SDK -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="MedhāVatika × Intellia360 Home">
+        <img src="assets/medhavatika-logo.png" alt="MedhāVatika Logo" class="brand-logo" />
+        <span class="brand-cross" aria-hidden="true">×</span>
+        <img src="assets/intellia360-logo.png" alt="Intellia360 Logo" class="brand-logo" />
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#benefits" class="nav-link">Benefits</a></li>
+          <li><a href="#curriculum" class="nav-link">Curriculum</a></li>
+          <li><a href="#mentor" class="nav-link">Mentor</a></li>
+          <li><a href="#details" class="nav-link">Course Details</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#register" class="btn btn-primary btn-sm nav-cta">Register Now</a></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mainNav">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= SECTION 1: HERO SECTION ================= -->
+    <section class="hero-section" id="hero">
+      <div class="math-bg-symbols" aria-hidden="true">
+        <span class="bg-sym s1">+</span>
+        <span class="bg-sym s2">÷</span>
+        <span class="bg-sym s3">π</span>
+        <span class="bg-sym s4">¾</span>
+        <span class="bg-sym s5">×</span>
+        <span class="bg-sym s6">√</span>
+        <span class="bg-sym s7">△</span>
+        <span class="bg-sym s8">%</span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <h1 class="hero-title">MATH GENIUS LAB</h1>
+          <p class="hero-subtitle">Turn Math Into Your Child's Superpower!</p>
+          <p class="hero-description">
+            A fun-filled, interactive mathematics programme designed to improve calculation speed,
+            strengthen mathematical concepts and build confidence.
+          </p>
+
+          <div class="hero-meta-pills">
+            <div class="meta-pill">
+              <span class="meta-icon" aria-hidden="true">🎂</span>
+              <div>
+                <span class="meta-label">Age Group</span>
+                <strong class="meta-value">8–12 Years</strong>
+              </div>
+            </div>
+            <div class="meta-pill">
+              <span class="meta-icon" aria-hidden="true">📅</span>
+              <div>
+                <span class="meta-label">Dates</span>
+                <strong class="meta-value">4–8 January 2027</strong>
+              </div>
+            </div>
+            <div class="meta-pill">
+              <span class="meta-icon" aria-hidden="true">💻</span>
+              <div>
+                <span class="meta-label">Format</span>
+                <strong class="meta-value">Live Interactive Sessions</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#register" class="btn btn-gold btn-lg">Register Your Child</a>
+            <a href="#curriculum" class="btn btn-outline-light btn-lg">Explore the Course</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <!-- Custom SVG Illustration: School children learning mathematics with symbols & geometry -->
+          <div class="hero-illustration-card">
+            <svg viewBox="0 0 500 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Children learning mathematics with numbers, fractions, and geometric shapes">
+              <!-- Soft background glow -->
+              <circle cx="250" cy="210" r="180" fill="url(#heroGlow)" opacity="0.25" />
+              <!-- Chalkboard / Learning Board -->
+              <rect x="65" y="45" width="370" height="230" rx="20" fill="#0F294A" stroke="#F4B400" stroke-width="4" />
+              <rect x="80" y="60" width="340" height="200" rx="12" fill="#163A66" />
+              <!-- Math on Board -->
+              <text x="105" y="105" fill="#F4B400" font-family="Poppins, sans-serif" font-weight="700" font-size="24">25 × 4 = 100</text>
+              <text x="285" y="105" fill="#2DD4BF" font-family="Poppins, sans-serif" font-weight="700" font-size="22">¾ + ¼ = 1</text>
+              <!-- Fraction Circle -->
+              <circle cx="155" cy="185" r="42" fill="#0F294A" stroke="#2DD4BF" stroke-width="3" />
+              <path d="M155 185 L155 143 A42 42 0 0 1 197 185 Z" fill="#F4B400" />
+              <path d="M155 185 L197 185 A42 42 0 0 1 155 227 Z" fill="#2DD4BF" opacity="0.85" />
+              <!-- Geometry Triangle & Ruler -->
+              <polygon points="270,220 345,220 307,150" fill="none" stroke="#F4B400" stroke-width="3.5" stroke-linejoin="round" />
+              <text x="295" y="205" fill="#FFFFFF" font-family="Nunito, sans-serif" font-weight="700" font-size="14">60°</text>
+              <!-- Floating Stars -->
+              <path d="M380 145 L385 157 L398 158 L388 166 L391 179 L380 172 L369 179 L372 166 L362 158 L375 157 Z" fill="#F4B400" />
+              <!-- Student 1 (Left) -->
+              <circle cx="150" cy="315" r="28" fill="#FDBA74" />
+              <path d="M122 308 C122 285, 178 285, 178 308 C178 295, 122 295, 122 308 Z" fill="#1E293B" />
+              <circle cx="141" cy="315" r="3" fill="#1E293B" />
+              <circle cx="159" cy="315" r="3" fill="#1E293B" />
+              <path d="M143 326 Q150 333 157 326" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round" fill="none" />
+              <path d="M112 390 C112 352, 188 352, 188 390 Z" fill="#0D9488" />
+              <!-- Student 2 (Right) -->
+              <circle cx="350" cy="315" r="28" fill="#F59E0B" opacity="0.2" />
+              <circle cx="350" cy="315" r="28" fill="#FDBA74" />
+              <path d="M320 310 C320 282, 380 282, 380 310 L376 324 C374 300, 326 300, 324 324 Z" fill="#0F172A" />
+              <circle cx="341" cy="315" r="3" fill="#1E293B" />
+              <circle cx="359" cy="315" r="3" fill="#1E293B" />
+              <path d="M343 326 Q350 333 357 326" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round" fill="none" />
+              <path d="M312 390 C312 352, 388 352, 388 390 Z" fill="#F4B400" />
+              <!-- Desk / Book in center -->
+              <rect x="205" y="348" width="90" height="42" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="3" />
+              <text x="223" y="375" fill="#0F294A" font-family="Poppins, sans-serif" font-weight="800" font-size="18">1 + 2 = 3</text>
+              <defs>
+                <radialGradient id="heroGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(250 210) rotate(90) scale(180)">
+                  <stop stop-color="#2DD4BF" />
+                  <stop offset="1" stop-color="#0F294A" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 2: BENEFITS ================= -->
+    <section class="section section-light" id="benefits">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">PROGRAMME BENEFITS</span>
+          <h2 class="section-title">Why Should Your Child Join Math Genius Lab?</h2>
+          <p class="section-subtitle">
+            Designed specifically for ages 8–12 to build speed, clarity, and a lifelong love for mathematics.
+          </p>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card reveal">
+            <div class="benefit-icon" aria-hidden="true">⚡</div>
+            <h3>Faster Mental Calculations</h3>
+            <p>Develop speed through smart calculation techniques.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <div class="benefit-icon" aria-hidden="true">🧱</div>
+            <h3>Strong Mathematical Foundation</h3>
+            <p>Understand mathematical concepts clearly.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <div class="benefit-icon" aria-hidden="true">🎯</div>
+            <h3>Improved Accuracy</h3>
+            <p>Learn techniques to reduce calculation errors.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <div class="benefit-icon" aria-hidden="true">🧠</div>
+            <h3>Logical Thinking</h3>
+            <p>Strengthen reasoning and problem-solving abilities.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <div class="benefit-icon" aria-hidden="true">🎮</div>
+            <h3>Interactive Learning</h3>
+            <p>Participate in engaging activities.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <div class="benefit-icon" aria-hidden="true">🌟</div>
+            <h3>Mathematical Confidence</h3>
+            <p>Develop confidence while solving problems.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <div class="benefit-icon" aria-hidden="true">🌍</div>
+            <h3>Real-Life Applications</h3>
+            <p>Understand how mathematics applies to everyday situations.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <div class="benefit-icon" aria-hidden="true">🏆</div>
+            <h3>Final Math Challenge</h3>
+            <p>Test learning through a fun mathematics challenge.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 3: CURRICULUM ================= -->
+    <section class="section section-tinted" id="curriculum">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">5-DAY LEARNING JOURNEY</span>
+          <h2 class="section-title">What Will Your Child Learn?</h2>
+          <p class="section-subtitle">
+            A structured, step-by-step 5-day curriculum covering Mental Math, Division, and Fractions.
+          </p>
+        </div>
+
+        <div class="curriculum-grid">
+          <article class="day-card reveal">
+            <div class="day-badge">DAY 1</div>
+            <h3 class="day-title">Mental Math Magic</h3>
+            <ul class="day-topics">
+              <li>Number sense.</li>
+              <li>Quick addition and subtraction.</li>
+              <li>Multiplication tricks.</li>
+              <li>Calculation shortcuts.</li>
+            </ul>
+          </article>
+
+          <article class="day-card reveal">
+            <div class="day-badge">DAY 2</div>
+            <h3 class="day-title">Multiplication &amp; Division Tricks</h3>
+            <ul class="day-topics">
+              <li>Multiplication strategies.</li>
+              <li>Division basics.</li>
+              <li>Divisibility rules.</li>
+              <li>Mental calculation.</li>
+            </ul>
+          </article>
+
+          <article class="day-card reveal">
+            <div class="day-badge">DAY 3</div>
+            <h3 class="day-title">Division Mastery</h3>
+            <ul class="day-topics">
+              <li>Long division.</li>
+              <li>Division shortcuts.</li>
+              <li>Word problems.</li>
+              <li>Real-life applications.</li>
+            </ul>
+          </article>
+
+          <article class="day-card reveal">
+            <div class="day-badge">DAY 4</div>
+            <h3 class="day-title">Fraction Fun</h3>
+            <ul class="day-topics">
+              <li>Understanding fractions.</li>
+              <li>Numerator and denominator.</li>
+              <li>Equivalent fractions.</li>
+              <li>Comparison and simplification.</li>
+            </ul>
+          </article>
+
+          <article class="day-card reveal">
+            <div class="day-badge">DAY 5</div>
+            <h3 class="day-title">Fraction Champions</h3>
+            <ul class="day-topics">
+              <li>Addition of fractions.</li>
+              <li>Subtraction of fractions.</li>
+              <li>Multiplication of fractions.</li>
+              <li>Division of fractions.</li>
+              <li>Final fun Math Challenge.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 4: MENTOR ================= -->
+    <section class="section section-light" id="mentor">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">COURSE MENTOR</span>
+          <h2 class="section-title">Learn From an Expert.</h2>
+        </div>
+
+        <div class="mentor-card reveal">
+          <div class="mentor-photo-wrap">
+            <img src="assets/mentor.png" alt="Surya VictorRaj – A Math Doctor" class="mentor-photo" />
+          </div>
+          <div class="mentor-info">
+            <span class="mentor-role-badge">A Math Doctor</span>
+            <h3 class="mentor-name">Surya VictorRaj</h3>
+            <p class="mentor-bio">
+              Surya VictorRaj leads the 5-Day Smart Mathematics Course, guiding young learners aged 8–12 through
+              concept-based, activity-driven, and experiential mathematics sessions focused on Mental Math,
+              Division, and Fractions.
+            </p>
+            <div class="mentor-highlights">
+              <span class="mentor-chip">Live Interactive Mentor</span>
+              <span class="mentor-chip">Concept-Based Teaching</span>
+              <span class="mentor-chip">Ages 8–12 Specialist</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 5: TESTIMONIALS ================= -->
+    <section class="section section-tinted" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">PARENT FEEDBACK</span>
+          <h2 class="section-title">What Parents Say About Us.</h2>
+          <p class="section-subtitle">
+            Verified parent reviews will appear here. (Editable placeholders shown below.)
+          </p>
+        </div>
+
+        <div class="carousel-wrapper reveal">
+          <button class="carousel-btn prev" id="prevTestimonial" aria-label="Previous testimonial">&#10094;</button>
+
+          <div class="carousel-viewport">
+            <div class="carousel-track" id="testimonialTrack">
+              <article class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <p class="testimonial-text">"[Verified Parent Feedback]"</p>
+                <div class="testimonial-author">
+                  <strong>[Parent Name]</strong>
+                  <span>Parent of [Child's Age]</span>
+                </div>
+              </article>
+
+              <article class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <p class="testimonial-text">"[Verified Parent Feedback]"</p>
+                <div class="testimonial-author">
+                  <strong>[Parent Name]</strong>
+                  <span>Parent of [Child's Age]</span>
+                </div>
+              </article>
+
+              <article class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <p class="testimonial-text">"[Verified Parent Feedback]"</p>
+                <div class="testimonial-author">
+                  <strong>[Parent Name]</strong>
+                  <span>Parent of [Child's Age]</span>
+                </div>
+              </article>
+
+              <article class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <p class="testimonial-text">"[Verified Parent Feedback]"</p>
+                <div class="testimonial-author">
+                  <strong>[Parent Name]</strong>
+                  <span>Parent of [Child's Age]</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <button class="carousel-btn next" id="nextTestimonial" aria-label="Next testimonial">&#10095;</button>
+        </div>
+
+        <div class="carousel-dots" id="carouselDots" aria-label="Testimonial pagination"></div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 6: LEARNING EXPERIENCE ================= -->
+    <section class="section section-light" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">HOW CHILDREN LEARN</span>
+          <h2 class="section-title">More Than Just Mathematics!</h2>
+          <p class="section-subtitle">
+            Every session is crafted to keep children engaged, curious, and excited to solve problems.
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          <div class="exp-card reveal">
+            <span class="exp-icon" aria-hidden="true">🎥</span>
+            <h3>Interactive Live Sessions</h3>
+            <p>Real-time two-way learning where every child participates actively.</p>
+          </div>
+          <div class="exp-card reveal">
+            <span class="exp-icon" aria-hidden="true">💡</span>
+            <h3>Concept-Based Learning</h3>
+            <p>Understanding the "why" behind every formula and shortcut.</p>
+          </div>
+          <div class="exp-card reveal">
+            <span class="exp-icon" aria-hidden="true">🧩</span>
+            <h3>Activity-Driven Teaching</h3>
+            <p>Engaging math puzzles, games, and hands-on exercises.</p>
+          </div>
+          <div class="exp-card reveal">
+            <span class="exp-icon" aria-hidden="true">🔬</span>
+            <h3>Experiential Learning</h3>
+            <p>Learning by doing rather than rote memorization.</p>
+          </div>
+          <div class="exp-card reveal">
+            <span class="exp-icon" aria-hidden="true">🛠️</span>
+            <h3>Practical Problem-Solving</h3>
+            <p>Applying math to everyday scenarios children relate to.</p>
+          </div>
+          <div class="exp-card reveal">
+            <span class="exp-icon" aria-hidden="true">🏅</span>
+            <h3>Final Mathematics Challenge</h3>
+            <p>A fun Day 5 challenge to celebrate progress and mastery.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 7: COURSE DETAILS ================= -->
+    <section class="section section-navy" id="details">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag tag-gold">PROGRAMME OVERVIEW</span>
+          <h2 class="section-title text-white">Course Details</h2>
+        </div>
+
+        <div class="details-card reveal">
+          <div class="details-grid">
+            <div class="detail-item">
+              <span class="detail-label">Course</span>
+              <strong class="detail-value">5-Day Smart Mathematics Course</strong>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Organisers</span>
+              <strong class="detail-value">MedhāVatika × Intellia360</strong>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Age Group</span>
+              <strong class="detail-value">8–12 Years</strong>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Dates</span>
+              <strong class="detail-value">4–8 January 2027</strong>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Duration</span>
+              <strong class="detail-value">5 Days</strong>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Format</span>
+              <strong class="detail-value">Live Interactive Mathematics Programme</strong>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Mentor</span>
+              <strong class="detail-value">Surya VictorRaj – A Math Doctor</strong>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Topics</span>
+              <strong class="detail-value">Mental Math | Division | Fractions</strong>
+            </div>
+            <div class="detail-item detail-item-full">
+              <span class="detail-label">Learning Style</span>
+              <strong class="detail-value">Concept-Based, Activity-Driven and Experiential</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 8 & 9: PRICING & REGISTRATION FORM ================= -->
+    <section class="section section-tinted" id="register">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">ENROLMENT</span>
+          <h2 class="section-title">Give Your Child the Gift of Mathematical Confidence!</h2>
+        </div>
+
+        <div class="pricing-register-grid">
+          <!-- Section 8: Pricing Card -->
+          <div class="pricing-card reveal">
+            <div class="pricing-header">
+              <span class="pricing-label">COMPLETE 5-DAY PROGRAMME</span>
+              <div class="price-amount">₹1,500</div>
+              <p class="price-note">One-time course fee (INR)</p>
+            </div>
+            <ul class="pricing-features">
+              <li>✓ 5 Days of Live Mathematics Learning</li>
+              <li>✓ Interactive Activities</li>
+              <li>✓ Practical Calculation Techniques</li>
+              <li>✓ Final Math Challenge</li>
+            </ul>
+            <a href="#registrationForm" class="btn btn-gold btn-lg btn-block" id="focusFormBtn">REGISTER NOW</a>
+          </div>
+
+          <!-- Section 9: Registration Form -->
+          <div class="registration-card reveal">
+            <h3 class="form-title">Child Registration Form</h3>
+            <p class="form-subtitle">Fill in the details below to proceed to secure Razorpay payment.</p>
+
+            <form id="registrationForm" novalidate>
+              <div class="form-group">
+                <label for="parentName">Parent's Full Name <span class="req">*</span></label>
+                <input type="text" id="parentName" name="parentName" placeholder="Enter parent's full name" required />
+                <span class="error-msg" id="parentNameError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="childName">Child's Full Name <span class="req">*</span></label>
+                <input type="text" id="childName" name="childName" placeholder="Enter child's full name" required />
+                <span class="error-msg" id="childNameError"></span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="parentEmail">Parent's Email Address <span class="req">*</span></label>
+                  <input type="email" id="parentEmail" name="parentEmail" placeholder="name@example.com" required />
+                  <span class="error-msg" id="parentEmailError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="mobileNumber">Mobile Number (India) <span class="req">*</span></label>
+                  <input type="tel" id="mobileNumber" name="mobileNumber" placeholder="10-digit mobile number" maxlength="10" required />
+                  <span class="error-msg" id="mobileNumberError"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="childAge">Child's Age <span class="req">*</span></label>
+                  <select id="childAge" name="childAge" required>
+                    <option value="">Select age</option>
+                    <option value="8">8 Years</option>
+                    <option value="9">9 Years</option>
+                    <option value="10">10 Years</option>
+                    <option value="11">11 Years</option>
+                    <option value="12">12 Years</option>
+                  </select>
+                  <span class="error-msg" id="childAgeError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="childGrade">Child's Grade / Class <span class="req">*</span></label>
+                  <input type="text" id="childGrade" name="childGrade" placeholder="e.g., Grade 4" required />
+                  <span class="error-msg" id="childGradeError"></span>
+                </div>
+              </div>
+
+              <div class="form-group checkbox-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="privacyConsent" name="privacyConsent" required />
+                  <span>I agree to the Privacy Policy and Terms &amp; Conditions for course registration.</span>
+                </label>
+                <span class="error-msg" id="privacyConsentError"></span>
+              </div>
+
+              <div id="paymentStatusBanner" class="status-banner hidden" role="alert"></div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block" id="submitRegBtn">
+                Proceed to Pay ₹1,500
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 11: FAQ ================= -->
+    <section class="section section-light" id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">GOT QUESTIONS?</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list reveal" id="faqAccordion">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>1. What is the age group for this programme?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>The programme is designed for children aged 8–12 years.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>2. What will children learn during these five days?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Children will learn Mental Math Magic (Day 1), Multiplication &amp; Division Tricks (Day 2), Division Mastery (Day 3), Fraction Fun (Day 4), and Fraction Champions with a Final fun Math Challenge (Day 5).</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>3. Is this an online live programme?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes, it is a Live Interactive Mathematics Programme.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>4. Who will conduct the sessions?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>The sessions will be conducted by Surya VictorRaj – A Math Doctor.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>5. What is the course fee?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>The course fee is ₹1,500 INR for the complete 5-day programme.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>6. What are the course dates?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>The course runs from 4–8 January 2027.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>7. How can I register my child?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>You can register by filling out the Child Registration Form on this page and completing the ₹1,500 payment via Razorpay.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>8. How will I receive registration confirmation?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Immediately after your payment is verified, an on-screen registration confirmation with your Payment ID will be displayed. [Editable Placeholder: Add email/WhatsApp confirmation details here.]</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 12: FINAL CTA ================= -->
+    <section class="section final-cta-section">
+      <div class="container final-cta-inner reveal">
+        <h2>Think Smart. Calculate Fast. Master Math!</h2>
+        <p>Give your child an engaging opportunity to explore mathematics, improve calculation skills and build confidence.</p>
+        <a href="#register" class="btn btn-gold btn-lg">ENROL YOUR CHILD NOW</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= SECTION 13: FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logos">
+          <img src="assets/medhavatika-logo.png" alt="MedhāVatika" class="footer-logo" />
+          <span class="brand-cross" aria-hidden="true">×</span>
+          <img src="assets/intellia360-logo.png" alt="Intellia360" class="footer-logo" />
+        </div>
+        <p class="footer-course-name"><strong>5-Day Smart Mathematics Course</strong> (MATH GENIUS LAB)</p>
+        <p class="footer-dates">Dates: 4–8 January 2027</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <p>Email: <a href="mailto:[contact@example.com]">[contact@example.com]</a></p>
+        <p>Phone: <a href="tel:[+91-XXXXXXXXXX]">[+91-XXXXXXXXXX]</a></p>
+      </div>
+
+      <div class="footer-legal">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#privacy-policy" id="openPrivacyLink">Privacy Policy</a></li>
+          <li><a href="#terms" id="openTermsLink">Terms and Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2027 MedhāVatika × Intellia360. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= REGISTRATION SUCCESS MODAL ================= -->
+  <div class="modal-overlay hidden" id="successModal" role="dialog" aria-modal="true" aria-labelledby="successModalTitle">
+    <div class="modal-card">
+      <div class="success-icon" aria-hidden="true">✓</div>
+      <h2 id="successModalTitle">Registration Successful!</h2>
+      <p class="modal-subtitle">Thank you for enrolling your child in the <strong>MATH GENIUS LAB</strong>.</p>
+      <div class="confirmation-details" id="confirmationDetails">
+        <!-- Populated dynamically by script.js -->
+      </div>
+      <button type="button" class="btn btn-primary btn-block" id="closeSuccessModal">Done</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
